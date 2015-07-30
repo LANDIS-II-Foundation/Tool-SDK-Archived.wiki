@@ -1,5 +1,7 @@
 Welcome to the Landis-SDK wiki!
 
+First, see the [**Repository Rules**](https://sites.google.com/site/landismodel/developers/developers-blog/repositoryrulesfromthetechnicaladvisorycommittee) from the Technical Advisory Committee.
+
 # LANDIS-II SDK
 
 The purpose of the LANDIS-II Software Development Kit (SDK) is to provide a convenient collection of resources useful to developers who are writing and distributing L-II extensions.
